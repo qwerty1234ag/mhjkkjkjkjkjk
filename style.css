@@ -1,0 +1,27 @@
+#canvas{
+    background-color: beige;
+    border: 1px solid brown;
+    margin-left: 200;
+}
+
+#myModal{
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    overflow: auto;
+    background-color: #00000086;
+
+}
+
+.modal-context{
+    background-color: white;
+    border: 1px solid;
+    margin: 15% auto;
+    padding: 28px;
+    width: 60%;
+    text-align: center;
+    font-size: 30px;
+}
